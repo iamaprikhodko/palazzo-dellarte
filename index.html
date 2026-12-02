@@ -1463,6 +1463,7 @@
     if (mode !== 'paint' && mode !== 'open') return;
     closeInfo();
     active = item;
+    ym(114806987, 'reachGoal', 'card_open');
     const { x, y } = ITEMS[item];
     // До какого значения карты роста идти, чтобы краска дошла до самого дальнего угла
     const corners = [[0, 0], [1, 0], [0, 1], [1, 1]];
